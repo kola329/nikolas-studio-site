@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nikolas Studio — разработка сайтов, Telegram-ботов и автоматизаций. Проекты, интерактивное демо и связь в Telegram.">
+  <meta name="theme-color" content="#151514">
+  <title>Nikolas Studio — сайты и Telegram-боты</title>
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Перейти к содержанию</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand home-button" href="#top" aria-label="Nikolas Studio — наверх"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><span>NIKOLAS <b>STUDIO</b></span></a>
+      <nav aria-label="Разделы сайта"><a href="#services">Услуги</a><a href="#work">Проекты</a><a href="#demo">Демо</a></nav>
+      <a class="pill top-contact" href="https://t.me/mariiiaanat" target="_blank" rel="noopener noreferrer">Telegram</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-art" aria-hidden="true"><canvas id="ribbon"></canvas></div>
+      <div class="wrap hero-layout">
+        <div class="hero-content">
+          <p class="eyebrow"><span class="line"></span> НЕЗАВИСИМАЯ ВЕБ-СТУДИЯ</p>
+          <h1 id="hero-title">Сайты<br><em>в движении.</em></h1>
+          <p class="hero-description">Я Николас. Разрабатываю сайты, Telegram-ботов и веб-инструменты для бизнеса и личных проектов.</p>
+          <div class="actions">
+            <a class="button primary" href="https://t.me/mariiiaanat" target="_blank" rel="noopener noreferrer">Написать в Telegram</a>
+            <a class="button secondary" href="#work">Смотреть проекты</a>
+          </div>
+        </div>
+      </div>
+      <div class="wrap hero-footer"><a href="#services">Что я делаю <span aria-hidden="true" class="scroll-line"></span></a></div>
+    </section>
+
+    <section class="section services wrap" id="services">
+      <div class="section-head reveal">
+        <p class="eyebrow"><span class="line"></span> УСЛУГИ</p>
+        <h2>Что я делаю</h2>
+      </div>
+      <div class="service-grid">
+        <article class="service service-main reveal">
+          <div class="service-symbol browser-symbol" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div><h3>Сайты</h3><p>Лендинги, визитки и портфолио. От дизайна и адаптации под телефон до запуска на домене.</p></div>
+        </article>
+        <article class="service reveal">
+          <div class="service-symbol chat-symbol" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div><h3>Telegram-боты</h3><p>Запись, ответы на частые вопросы и сбор заявок прямо в чате.</p></div>
+        </article>
+        <article class="service reveal">
+          <div class="service-symbol flow-symbol" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div><h3>Автоматизация</h3><p>Связываю формы, таблицы и Telegram. Делаю калькуляторы и небольшие веб-инструменты.</p></div>
+        </article>
+        <article class="service reveal">
+          <div class="service-symbol server-symbol" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div><h3>Запуск и хостинг</h3><p>Развёртываю сайты и ботов, подключаю домены и настраиваю HTTPS.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section work wrap" id="work">
+      <div class="section-head reveal">
+        <p class="eyebrow"><span class="line"></span> ВЫБРАННЫЙ ПРОЕКТ</p>
+        <h2>Портфолио<br class="mobile-break"> 3D-визуализатора</h2>
+      </div>
+      <article class="case reveal">
+        <div class="case-visual">
+          <img src="assets/vlad-sunset.webp" alt="Трёхмерная визуализация из портфолио Владимира" loading="lazy" width="840" height="540">
+          <div class="case-wordmark" aria-hidden="true"><small>ПОРТФОЛИО ВЛАДИМИРА</small><strong>VLAD<span>3D</span>VIZ</strong></div>
+        </div>
+        <div class="case-detail">
+          <div><h3>VLAD3DVIZ</h3><p>Сайт Владимира с галереями 3D-рендеров и анимированными рядами работ. Галереи адаптированы под телефон.</p></div>
+          <a class="button secondary" href="https://vlad3dviz.ru/" target="_blank" rel="noopener noreferrer">Открыть сайт</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="section demo-section" id="demo">
+      <div class="wrap demo-layout">
+        <div class="demo-copy reveal">
+          <p class="eyebrow"><span class="line"></span> ИНТЕРАКТИВНОЕ ДЕМО</p>
+          <h2>От первого<br>«привет» до заявки.</h2>
+          <p>Попробуй, как Telegram-бот помогает выбрать услугу и собрать заявку. Это демонстрация прямо на сайте.</p>
+        </div>
+        <div class="chat reveal" aria-label="Демо Telegram-бота">
+          <div class="chat-head">
+            <span class="avatar" aria-hidden="true">N</span>
+            <div><strong>Nikolas Studio</strong><span>Демо-бот</span></div>
+            <button id="reset-chat" type="button">Сначала</button>
+          </div>
+          <div class="chat-body" id="chat-log" role="log" aria-label="Сообщения" aria-live="polite">
+            <p class="bubble">Привет! Какой проект хочешь обсудить?</p>
+          </div>
+          <div class="chat-choices" id="chat-choices" aria-label="Варианты ответа">
+            <button type="button" data-option="site">Нужен сайт</button>
+            <button type="button" data-option="bot">Нужен бот</button>
+            <button type="button" data-option="automation">Автоматизация</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact wrap reveal" id="contact">
+      <p class="eyebrow"><span class="line"></span> КОНТАКТ</p>
+      <h2>Есть идея?<br><em>Обсудим.</em></h2>
+      <p>Расскажи, что хочешь сделать. Я предложу, с чего начать.</p>
+      <a class="button primary" href="https://t.me/mariiiaanat" target="_blank" rel="noopener noreferrer">Написать в Telegram</a>
+    </section>
+  </main>
+  <footer class="bottom wrap">
+    <a class="brand" href="#main"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><span>NIKOLAS <b>STUDIO</b></span></a>
+    <a href="https://t.me/mariiiaanat" target="_blank" rel="noopener noreferrer">@mariiiaanat</a>
+  </footer>
+</body>
+</html>
